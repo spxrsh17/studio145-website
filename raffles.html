@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio 145 — Raffles by Udman Square</title>
+<meta name="description" content="Studio 145 — Raffles by Udman Square">
+<meta property="og:title" content="Studio 145 — Raffles by Udman Square">
+<meta property="og:description" content="Studio 145 — Raffles by Udman Square">
+<meta property="og:image" content="assets/founders-wide.webp">
+<link rel="icon" type="image/png" href="assets/studio145-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;display=swap">
+<style>
+body{margin:0;background:#E9E8E5}
+a{color:inherit;text-decoration:none}
+.s145-link:hover{opacity:.6}
+.s145-btn{transition:background .5s,color .5s}.s145-btn:hover{background:#EDE9E1;color:#0E0E0D}
+.s145-card .s145-media{overflow:hidden}
+.s145-card .s145-media>*{transition:transform 1.4s cubic-bezier(.2,.7,.2,1),filter 1.2s}
+.s145-card:hover .s145-media>*{transform:scale(1.045);filter:brightness(1.12)}
+.s145-card .s145-more{opacity:0;transform:translateX(-8px);transition:opacity .6s,transform .6s}
+.s145-card:hover .s145-more{opacity:1;transform:none}
+.s145-card .s145-name{background:linear-gradient(#B8955A,#B8955A) 0 100%/0 1px no-repeat;transition:background-size .8s}
+.s145-card:hover .s145-name{background-size:100% 1px}
+.s145-nav a{position:relative}.s145-nav a::after{content:'';position:absolute;left:0;right:0;bottom:-5px;height:1px;background:#9C7A3C;transform:scaleX(0);transform-origin:center;transition:transform .7s cubic-bezier(.16,.8,.24,1)}.s145-nav a:hover::after{transform:scaleX(1)}
+@keyframes s145in{from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:none} }
+@keyframes s145line{from{transform:scaleX(0)} to{transform:scaleX(1)} }
+@keyframes s145rv{from{opacity:0;transform:translateY(44px);clip-path:inset(12% 0 0 0)} to{opacity:1;transform:none;clip-path:inset(0 0 0 0)} }
+.s145-a1{animation:s145in 1.4s cubic-bezier(.16,.8,.24,1) .15s both}
+.s145-a2{animation:s145in 1.4s cubic-bezier(.16,.8,.24,1) .45s both}
+.s145-a3{animation:s145in 1.6s cubic-bezier(.16,.8,.24,1) .7s both}
+.s145-rule{animation:s145line 1.4s cubic-bezier(.16,.8,.24,1) .4s both}
+@supports (animation-timeline: view()){.s145-reveal{animation:s145rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%} }
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.8s;animation-timing-function:cubic-bezier(.4,0,.2,1)}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important} }
+.s145-ov{position:absolute;left:0;right:0;bottom:0;padding:48px 22px 20px;background:linear-gradient(to top,rgba(10,10,9,.86),rgba(10,10,9,0));opacity:0;transform:translateY(12px);transition:opacity .8s cubic-bezier(.16,.8,.24,1),transform .8s cubic-bezier(.16,.8,.24,1);pointer-events:none}
+.s145-card:hover .s145-ov{opacity:1;transform:none}
+@media (hover: none){.s145-ov{opacity:1;transform:none} }
+@keyframes s145fade{from{opacity:0;transform:scale(1.04)} to{opacity:1;transform:scale(1)} }
+@keyframes s145rise{from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:none} }
+
+.s145-mb,.s145-mt{display:none}
+.s145-st{outline:none}
+.s145-hit{cursor:pointer}
+.s145-st .s145-tip{opacity:0;pointer-events:none;transition:none}
+.s145-hit:hover ~ .s145-tip,.s145-st:focus .s145-tip{opacity:1;transition:opacity .35s cubic-bezier(.4,0,.2,1)}
+.s145-st>g:first-child{transition:fill .35s}
+.s145-fine{opacity:0;transition:opacity .35s}
+.s145-st:has(.s145-hit:hover) .s145-fine,.s145-st:focus .s145-fine{opacity:1}
+.s145-st:has(.s145-hit:hover)>g:first-child,.s145-st:focus>g:first-child{fill:#2A2926}
+.s145-ring{transform-box:fill-box;transform-origin:center;animation:s145pulse 2.4s cubic-bezier(.2,.6,.3,1) infinite}
+@keyframes s145pulse{0%{transform:scale(1);opacity:.85}100%{transform:scale(3.2);opacity:0}}
+.s145-st:nth-of-type(3) .s145-ring{animation-delay:1s}.s145-st:nth-of-type(4) .s145-ring{animation-delay:2s}
+@media (min-width: 701px) and (max-width: 900px){.s145-nav{gap:22px !important;font-size:11px !important}.s145-head{padding:0 28px !important}}
+@media (max-width: 700px){
+html,body{overflow-x:hidden}
+.s145-page{padding:56px 10px 0 !important}
+.s145-frame{border-width:0 10px 40px !important}
+.s145-head{height:56px !important;padding:0 20px !important;flex-wrap:nowrap !important}
+.s145-logo{height:28px !important}
+.s145-mb{display:block;cursor:pointer;font-family:Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#1E1D1B;position:relative;z-index:2}
+.s145-head .s145-nav{position:fixed;top:56px;left:0;right:0;bottom:0;background:#E9E8E5;flex-direction:column;align-items:center;justify-content:center;gap:30px !important;font-size:16px !important;opacity:0;visibility:hidden;transition:opacity .6s cubic-bezier(.4,0,.2,1),visibility .6s}
+.s145-mt:checked ~ .s145-nav{opacity:1;visibility:visible}
+.s145-foot{padding:0 18px !important;font-size:10px !important;gap:10px !important}
+.s145-foot span{white-space:nowrap}
+.s145-foot > span:last-child{gap:14px !important}
+[style*="padding: 56px 48px"],[style*="padding: 72px 48px"],[style*="padding: 44px 48px"]{padding-left:16px !important;padding-right:16px !important}
+[style*="padding: 56px 48px"]{padding-top:36px !important}
+.s145-foot{margin:0 -10px !important}
+h1[style*="font-size: 47.5px"],h1[style*="font-size: 50.2px"],h1[style*="font-size: 73.9px"]{font-size:44px !important}
+p[style*="font-size: 42.2px"]{font-size:40px !important}
+[style*="flex: 1 1 560px"]{flex-basis:100% !important}
+.s145-pgrid{grid-template-columns:1fr !important;gap:36px !important}
+.s145-pgrid aside{position:static !important}
+.s145-pair{grid-template-columns:1fr !important}
+.s145-pair figure{margin-top:0 !important}
+.s145-pnum{display:none}
+.s145-spread{grid-template-columns:1fr !important;gap:18px !important;margin-bottom:72px !important}
+.s145-spread>*{grid-column:1 !important;grid-row:auto !important}
+.s145-sel{padding:48px 16px 64px !important}
+.s145-proj h1{font-size:32px !important}
+.s145-next img,.s145-next .s145-media>div{width:96px !important}
+}
+</style>
+</head>
+<body>
+<div class="s145-page" style="background: #E9E8E5; padding: 64px 28px 0; box-sizing: border-box">
+<div class="s145-frame" aria-hidden="true" style="position: fixed; inset: 0; border-style: solid; border-color: #E9E8E5; border-width: 0 28px 42px; pointer-events: none; z-index: 50"></div>
+<header class="s145-head" style="position: absolute; top: 0; left: 0; right: 0; height: 64px; z-index: 60; background: #E9E8E5; color: #1E1D1B; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 0 48px; box-sizing: border-box">
+<a href="index.html" aria-label="Studio 145, home" style="display: flex"><img class="s145-logo" src="assets/studio145-logo.png" fetchpriority="high" alt="Studio 145" style="height: 34px; width: auto; display: block"></a>
+<input type="checkbox" id="s145m" class="s145-mt" aria-label="Open menu"><label for="s145m" class="s145-mb">Menu</label><nav class="s145-nav" style="display: flex; flex-wrap: wrap; gap: 36px; font-family: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 400; text-transform: uppercase; letter-spacing: .12em"><a href="explore.html">Explore</a><a href="work.html" style="border-bottom: 1px solid #9C7A3C; padding-bottom: 2px">Work</a><a href="partners.html">Partners</a><a href="studio.html">Studio</a><a href="press.html">Press</a><a href="contact.html">Contact</a></nav>
+</header>
+<div style="background: #E9E8E5; color: #1E1D1B; font-family: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 300; min-height: calc(100vh - 106px)">
+<main class="s145-proj" style="max-width: 1344px; margin: 0 auto; box-sizing: border-box; max-width: 1240px; padding: 36px 48px 96px; color: #1E1D1B">
+<a class="s145-link" href="work.html" style="font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #6B6760">← All work</a>
+<header class="s145-a1" style="margin: 36px 0 52px; padding-bottom: 30px; border-bottom: 1px solid #CFCCC5; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div>
+<p style="margin: 0 0 14px; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #9C7A3C">Venues <span style="opacity: .5; margin: 0 6px">·</span> In progress</p>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', Garamond, 'Times New Roman', serif; font-weight: 400; font-size:42px; line-height: 1.08; letter-spacing: .01em">Raffles by Udman Square</h1>
+<p style="margin: 14px 0 0; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #6B6760">Ambience Island, Gurugram</p>
+</div>
+<span class="s145-pnum" style="font-family: 'Cormorant Garamond', Garamond, 'Times New Roman', serif; font-style: italic; font-size:30px; color: #B3AFA7; line-height: 1">01 <span style="font-size:18px">/ 06</span></span>
+</header>
+<div class="s145-pgrid" style="display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 64px; align-items: start">
+<aside class="s145-a2" style="position: sticky; top: 28px"><dl style="margin: 0; border-bottom: 1px solid #CFCCC5"><div style="padding: 13px 0; border-top: 1px solid #CFCCC5"><dt style="font-size:10px; letter-spacing: .16em; text-transform: uppercase; color: #8A867E; margin-bottom: 5px">Year</dt><dd style="margin: 0; font-size:13px; line-height: 1.5; color: #1E1D1B">2026</dd></div><div style="padding: 13px 0; border-top: 1px solid #CFCCC5"><dt style="font-size:10px; letter-spacing: .16em; text-transform: uppercase; color: #8A867E; margin-bottom: 5px">Type</dt><dd style="margin: 0; font-size:13px; line-height: 1.5; color: #1E1D1B">Venues</dd></div><div style="padding: 13px 0; border-top: 1px solid #CFCCC5"><dt style="font-size:10px; letter-spacing: .16em; text-transform: uppercase; color: #8A867E; margin-bottom: 5px">Status</dt><dd style="margin: 0; font-size:13px; line-height: 1.5; color: #1E1D1B">In progress</dd></div><div style="padding: 13px 0; border-top: 1px solid #CFCCC5"><dt style="font-size:10px; letter-spacing: .16em; text-transform: uppercase; color: #8A867E; margin-bottom: 5px">Client</dt><dd style="margin: 0; font-size:13px; line-height: 1.5; color: #1E1D1B">FNP Venues</dd></div><div style="padding: 13px 0; border-top: 1px solid #CFCCC5"><dt style="font-size:10px; letter-spacing: .16em; text-transform: uppercase; color: #8A867E; margin-bottom: 5px">Area</dt><dd style="margin: 0; font-size:13px; line-height: 1.5; color: #1E1D1B">60,000 sq ft</dd></div><div style="padding: 13px 0; border-top: 1px solid #CFCCC5"><dt style="font-size:10px; letter-spacing: .16em; text-transform: uppercase; color: #8A867E; margin-bottom: 5px">Guests</dt><dd style="margin: 0; font-size:13px; line-height: 1.5; color: #1E1D1B">1,500 to 2,000</dd></div><div style="padding: 13px 0; border-top: 1px solid #CFCCC5"><dt style="font-size:10px; letter-spacing: .16em; text-transform: uppercase; color: #8A867E; margin-bottom: 5px">Scope</dt><dd style="margin: 0; font-size:13px; line-height: 1.5; color: #1E1D1B">Architecture, interiors, lighting, production</dd></div></dl></aside>
+<div style="display: flex; flex-direction: column; gap: 80px">
+<figure class="s145-card s145-reveal" style="margin: 0; "><div class="s145-media"><img loading="lazy" decoding="async" src="assets/raffles-1.webp" alt="The façade at dusk" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block"></div><figcaption style="margin-top: 12px; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #6B6760">The façade at dusk</figcaption></figure>
+<p class="s145-reveal" style="margin: 0; max-width: 640px; font-family: 'Cormorant Garamond', Garamond, 'Times New Roman', serif; font-style: italic; font-weight: 400; font-size:23px; line-height: 1.5; color: #2A2926">A contemporary hospitality destination that blends luxury, function and immersive space, with a refined architectural language carried through its materials, its lighting and a carefully curated guest journey.</p>
+<div class="s145-pair" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start">
+<figure class="s145-card s145-reveal" style="margin: 0; "><div class="s145-media"><img loading="lazy" decoding="async" src="assets/raffles-2.webp" alt="The chandelier hall" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"></div><figcaption style="margin-top: 12px; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #6B6760">The chandelier hall</figcaption></figure>
+<figure class="s145-card s145-reveal" style="margin: 0; margin-top: 120px"><div class="s145-media"><img loading="lazy" decoding="async" src="assets/raffles-hall.webp" alt="The hall" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"></div><figcaption style="margin-top: 12px; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #6B6760">The hall</figcaption></figure>
+</div>
+<div class="s145-reveal" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 32px">
+<p style="margin: 0; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #6B6760">The project</p>
+<p style="margin: 0; max-width: 480px; font-size:13px; line-height: 1.8; color: #3A3936">Commissioned by FNP at Ambience Island, the 60,000 square foot banquet is planned for 1,500 to 2,000 guests, one of five venues on the island, each with its own design language.</p>
+</div>
+
+</div>
+</div>
+<a class="s145-card s145-next" href="omnia.html" style="margin-top: 112px; padding-top: 28px; border-top: 1px solid #CFCCC5; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #9C7A3C">Next project</span>
+<span class="s145-name" style="font-family: 'Cormorant Garamond', Garamond, 'Times New Roman', serif; font-size:30px; line-height: 1.1; color: #1E1D1B; align-self: flex-start">Omnia Convention by Tivoli</span>
+<span style="font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #6B6760">Sohna Road, Gurugram</span>
+</div>
+<div class="s145-media" style="flex: none"><img loading="lazy" decoding="async" src="assets/omnia-1.webp" alt="" style="width: 132px; aspect-ratio: 4 / 3; object-fit: cover; display: block"></div>
+</a>
+</main>
+</div>
+<div class="s145-foot" style="position: relative; z-index: 55; height: 42px; margin: 0 -28px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 48px; box-sizing: border-box; font-family: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; letter-spacing: .03em; color: #3A3936"><span>© 2026 Studio 145 <span style="margin: 0 8px; opacity: .5">|</span><a href="terms.html" style="color: inherit; text-decoration: none">Terms and Conditions</a></span><span style="display: flex; gap: 18px; align-items: center"><a href="https://www.instagram.com/studio__145/" target="_blank" rel="noopener" aria-label="Instagram" style="color: #3A3936; display: inline-flex; opacity: .8; transition: opacity .3s ease"><svg viewBox="0 0 24 24" style="width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor" stroke="none"/></svg></a><a href="https://www.linkedin.com/company/studio-145in/" target="_blank" rel="noopener" aria-label="LinkedIn" style="color: #3A3936; display: inline-flex; opacity: .8; transition: opacity .3s ease"><svg viewBox="0 0 24 24" style="width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.4"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M8 10.5v6M8 7.6v.1M11.5 16.5v-6M11.5 13.2c0-1.6 1-2.7 2.4-2.7s2.1 1 2.1 2.6v3.4"/></svg></a><a href="https://www.youtube.com/@Studio145Official" target="_blank" rel="noopener" aria-label="YouTube" style="color: #3A3936; display: inline-flex; opacity: .8; transition: opacity .3s ease"><svg viewBox="0 0 24 24" style="width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.4"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10.2 9.3v5.4l4.6-2.7z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61574942711090" target="_blank" rel="noopener" aria-label="Facebook" style="color: #3A3936; display: inline-flex; opacity: .8; transition: opacity .3s ease"><svg viewBox="0 0 24 24" style="width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.4"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M15.5 8.2h-1.6c-1.2 0-1.9.7-1.9 1.9V21M9.8 13h5.4"/></svg></a></span></div>
+</div>
+
+</body>
+</html>
