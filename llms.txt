@@ -1,0 +1,20 @@
+# Studio 145
+
+> Studio 145 is a venue design studio in Chhatarpur, New Delhi, India. It designs and builds luxury banquet, wedding, celebration and hospitality venues for venue owners, banquet developers and hospitality groups, covering architecture, interiors, lighting and production. Founded in 2022 by Faisal Shareef Khan (design and vision) and Jai Mangal Kumar (execution). Operated by Toast N Tales Pvt. Ltd.
+
+Contact: info@studio145.in, +91 96507 57550. Instagram: https://www.instagram.com/studio__145/ LinkedIn: https://www.linkedin.com/company/studio-145in/
+
+## Pages
+- [Work](https://spxrsh17.github.io/studio145-website/work): selected venues
+- [Studio](https://spxrsh17.github.io/studio145-website/studio): about the studio, founders, team and common questions
+- [Partners](https://spxrsh17.github.io/studio145-website/partners): hospitality groups the studio has built for
+- [Press](https://spxrsh17.github.io/studio145-website/press): coverage, with links to the original articles
+- [Contact](https://spxrsh17.github.io/studio145-website/contact): address, email, phone and enquiry form
+
+## Projects
+- [Raffles by Udman Square](https://spxrsh17.github.io/studio145-website/raffles): banquet venue in Ambience Island, Gurugram
+- [Omnia Convention by Tivoli](https://spxrsh17.github.io/studio145-website/omnia): convention venue in Sohna Road, Gurugram
+- [Aarunya Club and Convention by Tivoli](https://spxrsh17.github.io/studio145-website/aarunya): club and convention venue in Knowledge Park II, Greater Noida
+- [Club Rivera](https://spxrsh17.github.io/studio145-website/rivera): club venue in Gurugram
+- [Zoya Palace](https://spxrsh17.github.io/studio145-website/zoya): palace celebration venue in Agra, Uttar Pradesh
+- [Vione Signature Celebration](https://spxrsh17.github.io/studio145-website/vione): celebration venue in Akshardham, New Delhi
