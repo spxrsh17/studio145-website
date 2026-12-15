@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spxrsh17.github.io/studio145-website/sitemap.xml
