@@ -83,6 +83,7 @@ html,body{overflow-x:hidden}
 .s145-cr{left:24px !important;bottom:24px !important;font-size:11px !important}
 }
 </style>
+<style>@media (max-width: 700px), (orientation: portrait) and (max-width: 1100px){.s145-hero img{object-position:50% 42% !important}}</style>
 <style>:where(img){height:auto;max-width:100%}</style>
 </head>
 <body>
@@ -96,8 +97,8 @@ html,body{overflow-x:hidden}
 <div style="background: #0E0E0D; color: #EDE9E1; font-family: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 300">
 <section class="s145-hero" style="position: relative; overflow: hidden; height: calc(100vh - 106px); min-height: 540px; display: flex; flex-direction: column; justify-content: center">
 <picture style="position: absolute; inset: 0; display: block; animation: s145fade 2.4s ease-out both, s145kb 26s ease-in-out 2.4s infinite alternate">
-<source media="(max-width: 900px)" srcset="assets/founders-square.webp">
-<img width="1920" height="1080" src="assets/founders-wide.webp" alt="Faisal Shareef Khan and Jai Mangal Kumar, founders of Studio 145, seated against a dark stone wall" fetchpriority="high" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: 78% 40%; display: block">
+<source media="(max-width: 900px), (orientation: portrait)" srcset="assets/founders-square-480w.webp 480w, assets/founders-square-800w.webp 800w, assets/founders-square-1200w.webp 1200w, assets/founders-square-1600w.webp 1600w, assets/founders-square.webp 2048w" sizes="max(100vw, 100vh)">
+<img srcset="assets/founders-wide-480w.webp 480w, assets/founders-wide-800w.webp 800w, assets/founders-wide-1200w.webp 1200w, assets/founders-wide-1600w.webp 1600w, assets/founders-wide.webp 2560w" sizes="max(100vw, 178vh)" width="1920" height="1080" src="assets/founders-wide.webp" alt="Faisal Shareef Khan and Jai Mangal Kumar, founders of Studio 145, seated against a dark stone wall" fetchpriority="high" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: 78% 40%; display: block">
 </picture>
 <div class="s145-q" style="position: relative; padding: 0 clamp(24px, 4vw, 56px); max-width: min(520px, 100%); box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; gap: 28px; animation: s145rise 1.2s 1s ease-out both">
 <h1 style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: 0">Studio 145, luxury venue design studio in New Delhi</h1>
