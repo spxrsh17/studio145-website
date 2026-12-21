@@ -1,13 +1,8 @@
 /**
- * Studio 145 website enquiries -> Google Sheet
- *
- * 1. Create a Google Sheet (e.g. "Studio 145 - Website enquiries").
- * 2. In the sheet: Extensions > Apps Script. Delete what is there and paste this file.
- * 3. Click Deploy > New deployment > type "Web app".
- *      Execute as: Me      Who has access: Anyone
- *    Approve the permissions Google asks for.
- * 4. Copy the Web app URL (ends in /exec) and send it to Claude; it goes into contact.html.
+ * Studio 145 website enquiries -> Google Sheet "website leads"
+ * Deployed as a web app (Execute as: Me, Who has access: Anyone); the contact form posts to its /exec URL.
  */
+const SHEET_ID = '10OezqoxRKf191Cy8WekKr7cHcJddrpPq5vs6aVgtbpg';
 
 const NOTIFY = 'info@studio145.in';   // who gets an email for each enquiry; leave '' to switch off
 const FIELDS = ['name', 'company', 'email', 'phone', 'type', 'city', 'message', 'page'];
@@ -18,7 +13,7 @@ function doPost(e) {
   try {
     const p = (e && e.parameter) || {};
     if (p.website) return ok_();                      // spam trap filled in: ignore quietly
-    const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+    const sheet = SpreadsheetApp.openById(SHEET_ID).getSheets()[0];
     if (sheet.getLastRow() === 0) {
       sheet.appendRow(['Received', 'Name', 'Company', 'Email', 'Phone', 'Project type', 'City', 'Message', 'Page']);
       sheet.setFrozenRows(1);
