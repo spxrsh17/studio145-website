@@ -76,12 +76,21 @@ html,body{overflow-x:hidden}
 .s145-foot{margin:0 -10px !important;padding:0 18px !important;font-size:10px !important;gap:10px !important}
 .s145-foot span{white-space:nowrap}
 .s145-foot > span:last-child{gap:14px !important}
-.s145-hero{height:calc(100svh - 100px) !important;min-height:520px !important;justify-content:flex-end !important;padding-bottom:132px;box-sizing:border-box}
+.s145-hero{height:calc(100svh - 100px) !important;min-height:520px !important;box-sizing:border-box}
 .s145-q{padding:0 24px !important}
 .s145-q blockquote{font-size:20px !important}
-.s145-ex{left:24px !important;top:auto !important;bottom:72px !important;font-size:16px !important}
+.s145-ex{font-size:17px !important}
 .s145-cr{left:24px !important;bottom:24px !important;font-size:11px !important}
 }
+.s145-ex .s145-ex-line{display:block;width:40px;height:1px;background:#B8955A;transition:width .8s cubic-bezier(.16,.8,.24,1)}
+.s145-ex{white-space:nowrap;transition:color .6s}.s145-ex:hover{color:#FFFFFF}.s145-ex:hover .s145-ex-line{width:76px}
+.s145-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to right,rgba(10,10,9,.55),rgba(10,10,9,.2) 34%,rgba(10,10,9,0) 52%)}
+@media (max-width: 900px), (orientation: portrait) and (max-width: 1100px){
+.s145-hero{justify-content:flex-start !important;padding-top:clamp(36px,8vh,84px) !important;padding-bottom:0 !important}
+.s145-q{max-width:min(78%, 440px) !important}
+.s145-shade{background:linear-gradient(to bottom,rgba(10,10,9,.6),rgba(10,10,9,.25) 30%,rgba(10,10,9,0) 46%)}
+}
+@media (max-width: 420px){.s145-q{max-width:72% !important;gap:26px !important}.s145-q blockquote{font-size:18px !important;line-height:1.18 !important}.s145-ex{font-size:16px !important;gap:14px !important}.s145-ex .s145-ex-line{width:28px}}
 </style>
 <style>@media (max-width: 700px), (orientation: portrait) and (max-width: 1100px){.s145-hero img{object-position:50% 42% !important}}</style>
 <style>:where(img){height:auto;max-width:100%}</style>
@@ -100,13 +109,15 @@ html,body{overflow-x:hidden}
 <source media="(max-width: 900px), (orientation: portrait)" srcset="assets/founders-square-480w.webp 480w, assets/founders-square-800w.webp 800w, assets/founders-square-1200w.webp 1200w, assets/founders-square-1600w.webp 1600w, assets/founders-square.webp 2048w" sizes="max(100vw, 100vh)">
 <img srcset="assets/founders-wide-480w.webp 480w, assets/founders-wide-800w.webp 800w, assets/founders-wide-1200w.webp 1200w, assets/founders-wide-1600w.webp 1600w, assets/founders-wide.webp 2560w" sizes="max(100vw, 178vh)" width="1920" height="1080" src="assets/founders-wide.webp" alt="Faisal Shareef Khan and Jai Mangal Kumar, founders of Studio 145, seated against a dark stone wall" fetchpriority="high" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: 78% 40%; display: block">
 </picture>
-<div class="s145-q" style="position: relative; padding: 0 clamp(24px, 4vw, 56px); max-width: min(520px, 100%); box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; gap: 28px; animation: s145rise 1.2s 1s ease-out both">
+<div class="s145-shade" aria-hidden="true"></div>
+<div class="s145-q" style="position: relative; z-index: 2; padding: 0 clamp(24px, 4.5vw, 64px); max-width: min(560px, 40vw); box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; gap: 34px; animation: s145rise 1.2s 1s ease-out both">
 <h1 style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: 0">Studio 145, luxury venue design studio in New Delhi</h1>
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 18px">
 <blockquote style="margin: 0; font-family: 'Cormorant Garamond', Garamond, 'Times New Roman', serif; font-weight: 400; font-style: italic; font-size: clamp(20px, .9vw + 11px, 25px); line-height: 1.12; letter-spacing: .02em; color: #D9D4CB"><span style="display: block; animation: s145line1 1.6s cubic-bezier(.16,.8,.24,1) 1.2s both">“We didn’t just want to design.</span><span style="display: block; animation: s145line1 1.6s cubic-bezier(.16,.8,.24,1) 1.8s both">We wanted to create impact.”</span></blockquote>
 </figure>
+<a class="s145-ex" href="explore" style="display: inline-flex; align-items: center; gap: 18px; font-family: 'Cormorant Garamond', Garamond, 'Times New Roman', serif; font-style: italic; font-weight: 400; font-size: 19px; letter-spacing: .02em; color: #EDE9E1; animation: s145rise 1.2s 1.4s ease-out both"><span class="s145-ex-line" aria-hidden="true"></span>Explore Studio 145</a>
 </div>
-<a class="s145-link s145-ex" href="explore" style="position: absolute; left: calc(clamp(24px, 4vw, 56px) + 48px); top: calc(50% + clamp(78px, 8.5vw, 124px)); display: inline-flex; align-items: center; gap: 16px; font-family: 'Cormorant Garamond', Garamond, 'Times New Roman', serif; font-style: italic; font-weight: 400; font-size: 17px; color: #9A958C; animation: s145rise 1.2s 1.4s ease-out both">Explore Studio 145 <svg aria-hidden="true" width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1" style="animation: s145nudge 3.2s ease-in-out 3s infinite"><path d="M0 5h21M16 1l5 4-5 4"></path></svg></a>
+
 <div class="s145-cr" style="position: absolute; left: clamp(24px, 4vw, 56px); bottom: 32px; font-size: 12px; color: #9A958C"></div>
 </section>
 </div>
