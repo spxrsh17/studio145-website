@@ -4,7 +4,7 @@
  */
 const SHEET_ID = '10OezqoxRKf191Cy8WekKr7cHcJddrpPq5vs6aVgtbpg';
 
-const NOTIFY = 'info@studio145.in';   // who gets an email for each enquiry; leave '' to switch off
+const NOTIFY = '';   // email for each enquiry: switched off (put an address here to switch on)
 const FIELDS = ['name', 'company', 'email', 'phone', 'type', 'city', 'message', 'page'];
 
 function doPost(e) {
