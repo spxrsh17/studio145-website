@@ -32,7 +32,11 @@
 body{margin:0;background:#E9E8E5}
 a{color:inherit;text-decoration:none}
 .s145-link:hover{opacity:.6}
-.s145-faq summary::-webkit-details-marker{display:none}.s145-faq .s145-plus{transition:transform .4s}.s145-faq[open] .s145-plus{transform:rotate(45deg)}
+.s145-faq summary::-webkit-details-marker{display:none}
+.s145-bars{display:inline-flex;align-items:flex-end;gap:2px;height:12px}.s145-bars i{display:block;width:2px;height:3px;background:currentColor;transition:height .4s}
+.s145-sound[aria-pressed="true"] .s145-bars i{animation:s145eq 1.1s ease-in-out infinite}.s145-sound[aria-pressed="true"] .s145-bars i:nth-child(2){animation-delay:.2s}.s145-sound[aria-pressed="true"] .s145-bars i:nth-child(3){animation-delay:.45s}.s145-sound[aria-pressed="true"] .s145-bars i:nth-child(4){animation-delay:.1s}
+@keyframes s145eq{0%,100%{height:3px}50%{height:12px}}
+.s145-sound:hover{opacity:.75}.s145-faq .s145-plus{transition:transform .4s}.s145-faq[open] .s145-plus{transform:rotate(45deg)}
 .s145-btn{transition:background .5s,color .5s}.s145-btn:hover{background:#EDE9E1;color:#0E0E0D}
 .s145-card .s145-media{overflow:hidden}
 .s145-card .s145-media>*{transition:transform 1.4s cubic-bezier(.2,.7,.2,1),filter 1.2s}
@@ -96,6 +100,9 @@ p[style*="font-size: 42.2px"]{font-size:40px !important}
 .s145-pair figure{margin-top:0 !important}
 .s145-pnum{display:none}
 .s145-pmore{grid-template-columns:1fr !important;gap:12px !important}
+.s145-reelsec{height:auto !important;min-height:0 !important;aspect-ratio:4 / 5;margin:0 -10px !important}
+.s145-sound{left:16px !important;bottom:22px !important}
+.s145-team{gap:28px 14px !important}.s145-team>figure{width:calc(50% - 7px) !important}
 .s145-spread{grid-template-columns:1fr !important;gap:18px !important;margin-bottom:72px !important}
 .s145-spread>*{grid-column:1 !important;grid-row:auto !important}
 .s145-sel{padding:48px 16px 64px !important}
@@ -129,7 +136,7 @@ p[style*="font-size: 42.2px"]{font-size:40px !important}
 <figure class="s145-card s145-reveal" style="margin: 0; "><div class="s145-media"><img srcset="assets/zoya-1-480w.webp 480w, assets/zoya-1-800w.webp 800w, assets/zoya-1.webp 1170w" sizes="(max-width: 700px) 70vw, (max-width: 1100px) 52vw, 860px" width="1170" height="1302" loading="lazy" decoding="async" src="assets/zoya-1.webp" alt="Zoya Palace, the entrance" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block"></div><figcaption style="margin-top: 12px; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #5E5A54">The entrance</figcaption></figure>
 <p class="s145-reveal" style="margin: 0; max-width: 640px; font-family: 'Cormorant Garamond', Garamond, 'Times New Roman', serif; font-style: italic; font-weight: 400; font-size:23px; line-height: 1.5; color: #2A2926">Grandeur and timeless hospitality for large celebrations, with opulent interiors, elegant detailing and majestic volumes that stay with guests long after the evening ends.</p>
 <div class="s145-pair" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start">
-<figure class="s145-card s145-reveal" style="margin: 0; "><div class="s145-media"><img srcset="assets/zoya-2-480w.webp 480w, assets/zoya-2-800w.webp 800w, assets/zoya-2.webp 1122w" sizes="(max-width: 700px) 71vw, (max-width: 1100px) 25vw, 419px" width="1122" height="1402" loading="lazy" decoding="async" src="assets/zoya-2.webp" alt="Zoya Palace, the lobby" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"></div><figcaption style="margin-top: 12px; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #5E5A54">The lobby</figcaption></figure>
+<figure class="s145-card s145-reveal" style="margin: 0; "><div class="s145-media"><img srcset="assets/zoya-2-480w.webp 480w, assets/zoya-2-800w.webp 800w, assets/zoya-2.webp 1122w" sizes="(max-width: 700px) 70vw, (max-width: 1100px) 24vw, 419px" width="1122" height="1402" loading="lazy" decoding="async" src="assets/zoya-2.webp" alt="Zoya Palace, the lobby" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"></div><figcaption style="margin-top: 12px; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color: #5E5A54">The lobby</figcaption></figure>
 
 </div>
 <div class="s145-reveal s145-pmore" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 32px">
